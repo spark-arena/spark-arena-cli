@@ -48,7 +48,7 @@ Available commands: login, setup, benchmark, update, logout, exit
 
 ### First-Time Setup
 
-1. **Login** — authenticate with your Google account (must be pre-approved by an admin):
+1. **Login** — authenticate with your Google/Github account (must be pre-approved by an admin):
 
    ```
    spark-arena> login
@@ -94,7 +94,7 @@ spark-arena> update
 
 | Command | Description |
 |---------|-------------|
-| `login` | Authenticate with Google |
+| `login` | Authenticate with Google/Github |
 | `setup` | Configure environment and clone repos |
 | `benchmark [recipes...]` | Run one or more benchmark recipes |
 | `update` | Pull latest changes for llama-benchy and spark-vllm-docker |
